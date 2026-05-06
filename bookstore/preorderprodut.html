@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Product Page</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Fontawesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        
+        a {
+            color: black; 
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-container">
+        <div class="header-content">
+            <div class="header-left">
+                <p>WELCOME!</p>
+            </div>
+            <div class="header-right">
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Find a Store</a> 
+                <a href="#"><i class="fas fa-phone-alt"></i> 7788665544</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-styling">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+            </a>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="fiction.html">Fiction</a>
+                </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="non-fiction.html">Non-Fiction</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="BM.html">Business & Management</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="index.php">New & Noteworthy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php">Summer Reads</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php" style="color: red;">Sale</a>
+              </li>
+            </ul>
+          </div>
+    </nav> 
+    
+    <!-- Main section -->
+    <main id="main-site">
+        <!--first Product page -->
+          
+          <section class="py-3" id="book16Section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <img src="images/prebook1.webp" alt="book1" class="img-fluid">
+                    </div>
+                    <div class="col-sm-6 py-5">
+                        <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Before We Forget Kindness</h5>
+                        <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Toshikazu Kawaguchi</small>
+                        
+                        <!-- Product price -->
+                        <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 19 September 2024</p>   
+                        <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                            <tr>
+                                <td>Rs. 539</td>
+                            </tr>
+                            <tr>
+                                <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                            </tr>
+                        </table>
+                        <!-- !Product price -->
+            
+                        <div class="col-6">
+                            <!-- Product quantity section -->  
+                            <div class="qty d-flex">
+                                <h6 class="font-baloo">Qty</h6>
+                                <div class="px-2 d-flex font-rale">
+                                    <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                    <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                    <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                                </div>
+                            </div>
+                            <!-- !Product quantity section -->  
+                        </div>
+            
+                        <div class="row pt-4">
+                            <div class="pb-3">
+                                <form action="manage_cart.php" method="POST">
+                                    <!-- Hidden input fields containing book details -->
+                                    <input type="hidden" name="item_name" value="Before We Forget Kindness">
+                                    <input type="hidden" name="author" value="Toshikazu Kawaguchi">
+                                    <input type="hidden" name="price" value="539">
+                                    <input type="hidden" name="quantity" value="1">
+                                    
+                                    <!-- "Pre Order Now" button -->
+                                    <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Pre Order Now</button>
+                                </form>
+                            </div>
+                        </div>
+                    
+            
+                        
+                        <hr>
+                        <!-- product-details -->
+                            <div id="product-details">
+                                <h5>Product Details</h5>
+                                <table class="product-table">
+                                    <tr>
+                                        <th>Title:</th>
+                                        <td>Before We Forget Kindness</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Author:</th>
+                                        <td>Toshikazu Kawaguchi</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Publisher:</th>
+                                        <td>Picador</td>
+                                    </tr>
+                                    <tr>
+                                        <th>SKU:</th>
+                                        <td>BK0501377</td>
+                                    </tr>
+                                    <tr>
+                                        <th>EAN:</th>
+                                        <td>9780008507268</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Number Of Pages:</th>
+                                        <td>192</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Language:</th>
+                                        <td>English</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Binding:</th>
+                                        <td>Paperback</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Reading Age:</th>
+                                        <td>18 years and up</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Country Of Origin:</th>
+                                        <td>USA</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Release Date:</th>
+                                        <td>19 September 2024</td>
+                                    </tr>
+                                </table>
+                            </div>
+                         <!-- !product-details -->
+                    </div>
+
+                    <div class="col-12">
+                        <h6 class="font-rubik">Product Description</h6>
+                        <hr>
+                        <p class="font-rale font-size-14">Toshikazu Kawaguchi was born in Osaka, Japan, in 1971. He formerly produced, directed and wrote for the theatrical group Sonic Snail. As a playwright, his works include COUPLE, Sunset Song, and Family Time. The novel Before the coffee gets cold is adapted from a 1110 Productions play by Kawaguchi, which won the 10th Suginami Drama Festival grand prize.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!--   !product  -->
+
+    <!--second Product page -->
+    <section class="py-3" id="book17Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/prebook2.webp" alt="book2" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Life Impossible</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Matt Haig</small>
+                    
+                    <!-- Product price -->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 29 August 2024</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs. 719</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!-- !Product price -->
+        
+                    <div class="col-6">
+                        <!-- Product quantity section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !Product quantity section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Life Impossible">
+                                <input type="hidden" name="author" value="Matt Haig">
+                                <input type="hidden" name="price" value="719">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Pre Order Now" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Pre Order Now</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Life Impossible</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Matt Haig</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0496201</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780670099580</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>29 August 2024</td>
+                                </tr>
+                            </table>
+                        </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">The remarkable next novel from Matt Haig, the author of #1 New York Times bestseller The Midnight Library, with more than nine million copies sold worldwide
+
+                        “What looks like magic is simply a part of life we don’t understand yet…”
+                        
+                        When retired math teacher Grace Winters is left a run-down house on a Mediterranean island by a long-lost friend, curiosity gets the better of her. She arrives in Ibiza with a one-way ticket, no guidebook and no plan.
+                        
+                        Among the rugged hills and golden beaches of the island, Grace searches for answers about her friend’s life, and how it ended. What she uncovers is stranger than she could have dreamed. But to dive into this impossible truth, Grace must first come to terms with her past.
+                        
+                        Filled with wonder and wild adventure, this is a story of hope and the life-changing power of a new beginning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--third Product page -->
+    <section class="py-3" id="book18Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/prebook3.webp" alt="book3" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Golden Road: How Ancient India Transformed The World</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">William Dalrymple</small>
+                    
+                    <!-- Product price -->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 12 September 2024</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs. 899</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!-- !Product price -->
+        
+                    <div class="col-6">
+                        <!-- Product quantity section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !Product quantity section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Golden Road: How Ancient India Transformed The World">
+                                <input type="hidden" name="author" value="William Dalrymple">
+                                <input type="hidden" name="price" value="899">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Pre Order Now" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Pre Order Now</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Golden Road: How Ancient India Transformed The World</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>William Dalrymple
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Macmillan</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494939</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>256</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>12 September 2024</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">India was the forgotten heart of the ancient world For a millennium and a half, from about 250 BC to 1200 AD, India was a confident exporter of its diverse civilisation, creating around it a vast empire of ideas, an ‘Indosphere’ where its influence was predominant. During this period, the rest of Asia was the willing recipient of a mass-transfer of Indian soft power. Indian art, religions, technology, astronomy, music, dance, literature, mathematics and mythology blazed a trail across the world, along a Golden Road that stretched from the Red Sea to the Pacific, connecting different places and ideas to one another. Like ancient Greece, ancient India came up with a set of profound answers to the big questions about what the world is, how it operates, why we are here and how we should live our lives. Out of India came holy men, monks and missionaries as well as pioneering merchants and artists, astronomers and healers, scientists and mathematicians. The Golden Road highlights India’s oft-forgotten position as a crucial economic and civilisational hub at the heart of ancient Eurasia. Multiple award-winning historian William Dalrymple gives a name to this spread of Indian ideas that transformed the world; crossing political borders and influencing everything they touched, from statues of Indian ascetics erected in Roman seaports to Cambodian friezes of the Mahabharata, from the Buddhism of Japan to the Hindu rituals of Bali, from the echoes of Sanskrit poems found in Chinese poetry to the discovery of the algorithm and the observatories of Baghdad. Over half the world’s population lives in areas where Indian religions and culture are, or once were, dominant. Meanwhile India’s intellectual influence travelled far to the West, giving us not only crucial mathematical concepts such as zero, but also the very numbers we use to this day: arguably the nearest thing humanity has to a universal language. Drawing from a lifetime of scholarship, Dalrymple argues that India is the great intellectual and philosophical superpower of ancient Asia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--Fourth Product page -->
+    <section class="py-3" id="book19Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/prebook4.webp" alt="book4" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Diary Of A Wimpy Kid: Hot Mess (Book 19)</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Jeff Kinney</small>
+                    
+                    <!-- Product price -->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 22 October 2024</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs. 519</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!-- !Product price -->
+        
+                    <div class="col-6">
+                        <!-- Product quantity section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !Product quantity section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Diary Of A Wimpy Kid: Hot Mess (Book 19)">
+                                <input type="hidden" name="author" value="Jeff Kinney">
+                                <input type="hidden" name="price" value="519">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Pre Order Now" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Pre Order Now</button>
+                            </form>
+                        </div>
+                    </div>
+            
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Diary Of A Wimpy Kid: Hot Mess (Book 19)</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Jeff Kinney</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Penguin UK</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494993</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>464</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>22 October 2024</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">International bestselling author Jeff Kinney serves up heaps of laughs in Hot Mess, the 19th book in the Diary of a Wimpy Kid series. Greg Heffley is caught in the middle as the two halves of his extended family come together in a sidesplittingly relatable summer story!
+
+                        Collect all the books in the #1 bestselling Diary of a Wimpy Kid series: Diary of a Wimpy Kid (#1) | Rodrick Rules (#2) | The Last Straw (#3) | Dog Days (#4) | The Ugly Truth (#5) | Cabin Fever (#6) | The Third Wheel (#7) | Hard Luck (#8) | The Long Haul (#9) | Old School (#10) | Double Down (#11) | The Getaway (#12) | The Meltdown (#13) | Wrecking Ball (#14) | The Deep End (#15) | Big Shot (#16) | Diper Överlöde (#17) | No Brainer (#18) | Hot Mess (#19)
+                        
+                        See the Wimpy Kid World in a whole new way with the #1 bestselling Awesome Friendly books, told from the perspective of Greg Heffley’s best friend Rowley Jefferson: Diary of an Awesome Friendly Kid: Rowley Jefferson’s Journal | Rowley Jefferson’s Awesome Friendly Adventure | Rowley Jefferson’s Awesome Friendly Spooky Stories
+                        
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!--Fifth Product page -->
+    <section class="py-3" id="book20Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/prebook5.webp" alt="book5" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Naga Warriors 1: Battle Of Gokul Vol 1</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Akshat Gupta</small>
+                    
+                    <!-- Product price -->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 27 May 2024</p>
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs. 225</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!-- !Product price -->
+        
+                    <div class="col-6">
+                        <!-- Product quantity section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !Product quantity section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Naga Warriors 1: Battle Of Gokul Vol 1">
+                                <input type="hidden" name="author" value="Akshat Gupta">
+                                <input type="hidden" name="price" value="225">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Pre Order Now" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Pre Order Now</button>
+                            </form>
+                        </div>
+                    </div>
+        
+                    
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Naga Warriors 1: Battle Of Gokul Vol 1</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Akshat Gupta</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Fourth Estate</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0501281</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780008710637</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>253 pages</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>27 May 2024</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">To prepare for the future, our ancestors created the Naga sadhus―a clan of warriors for the protection of Dharma, as proclaimed by Adi Guru Shankaracharya in the eighth century. This sect of Shiva devotees has stood firm, living selflessly and fighting fearlessly. For centuries, they have died the death of heroes, serving and saving Dharma and the temples.
+
+                        In the year 1757, 111 Naga sadhus borrowed the majestic weapons of the idols of their gods. Fueled by their belief in Lord Shiva, they gathered an invincible courage to protect the temples of Gokul. They stood as an indestructible wall, led by Ajaa, a fearless Naga warrior, against the Afghan army of 4000 men, a cavalry of 200 horses and 100 camels, and 20 cannons. The brutal Afghan army was led by Sardar Khan, the most ruthless commander of Emperor Ahmed Shah Abdali, ill-famed for the demolition of temples and building a history of genocide in Bharat.
+                        
+                        The fight continues. This is the Naga warrior’s commitment to courage and determination. This is the clash of Shiva devotees against the devils that lie under men’s skin. This is the Battle of Gokul.
+                        
+                         </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--   !product  -->
+
+
+
+
+        
+
+        <!-- Half Priced Books -->
+        <section id="halfpricedbooks">
+            <div class="container py-5">
+                <h1 class="newnoteworthy-heading">Half Priced Books</h1>
+                <hr>
+                <!-- Outer Owl Carousel -->
+                <div class="owl-carousel owl-theme">
+                    <!-- First Carousel Item -->
+                    <div class="item py-2">
+                    <form action="manage_cart.php" method="POST">
+                        <div class="book">
+                            <a href="saleproductpage.html?book=book21"><img src="images/hpbook1.webp" alt="book1" class="img-fluid">
+                                <div class="newnoteworthy-content-text">
+                                    <h2 class="book-title">Unfinished</h2>
+                                    <h3 class="book-author">Priyanka Chopra</h3>
+                                </div>
+                            </a>
+                            <div class="price py-2">
+                                <span id="originalPrice" class="original-price">Rs.800<br></span>
+                                <span id="discount" class="discount-tag">(50% off)</span>
+                            </div>
+                            <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                            
+                        </div>
+                    
+                </div>
+        
+                <!-- Second Carousel Item -->
+                <div class="item py-2">
+                
+                    <div class="book">
+                        <a href="saleproductpage.html?book=book22"><img src="images/hpbook2.jpg" alt="book2" class="img-fluid">
+                            <div class="newnoteworthy-content-text">
+                                <h2 class="book-title">Impressions Of Rajasthan</h2>
+                                <h3 class="book-author">Carisse Busquet<br>Gerard Busquet</h3>
+                            </div>
+                        </a>
+                        <div class="price py-2">
+                            <span id="originalPrice" class="original-price">Rs.1000<br></span>
+                            <span id="discount" class="discount-tag">(50% off)</span>
+                        </div>
+                        <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                        
+                    </div>
+                
+            </div>
+        
+            <!-- Third Carousel Item -->
+            <div class="item py-2">
+            
+                <div class="book">
+                    <a href="saleproductpage.html?book=book23"><img src="images/hpbook3.avif" alt="book3" class="img-fluid">
+                        <div class="newnoteworthy-content-text">
+                            <h2 class="book-title">Between Bombay & Mumbai</h2>
+                            <h3 class="book-author">Fawzan Husain<br>Ashok Hegde</h3>
+                        </div>
+                    </a>
+                    <div class="price py-2">
+                        <span id="originalPrice" class="original-price">Rs.2500<br></span>
+                        <span id="discount" class="discount-tag">(50% off)</span>
+                    </div>
+                    <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                </div>
+            
+        </div>
+        
+        <div class="item py-2">
+        
+            <div class="book">
+                <a href="saleproductpage.html?book=book24"><img src="images/hpbook4.jpg" alt="book4" class="img-fluid">
+                    <div class="newnoteworthy-content-text">
+                        <h2 class="book-title">Exotic Indian Interiors</h2>
+                        <h3 class="book-author">Tarun Chopra</h3>
+                    </div>
+                </a>
+                <div class="price py-2">
+                    <span id="originalPrice" class="original-price">Rs.1250<br></span>
+                    <span id="discount" class="discount-tag">(50% off)</span>
+                </div>
+                <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                
+            </div>
+        
+        </div>
+        
+        <div class="item py-2">
+        
+        <div class="book">
+            <a href="saleproductpage.html?book=book25"><img src="images/hpbook5.webp" alt="book5" class="img-fluid">
+                <div class="newnoteworthy-content-text">
+                    <h2 class="book-title">Style Your Perfect Wedding</h2>
+                    <h3 class="book-author">DK</h3>
+                </div>
+            </a>
+            <div class="price py-2">
+                <span id="originalPrice" class="original-price">Rs.2000<br></span>
+                <span id="discount" class="discount-tag">(50% off)</span>
+            </div>
+            <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Boook</button>
+            
+        </div>
+        
+        </div>
+        </div>
+        </div>
+        <!-- End Outer Owl Carousel -->
+        </div>
+        </section>
+
+
+    </main>  
+    
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <footer id="footer" class="bg-white text-dark py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-12">
+                        <p class="font-size-14 font-rale text-black-50">Subscribe to our newsletter and stay updated on latest offers, discounts and events near you.</p>
+                        <h4 class="heading-footer">Stay In The Know</h4>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <form id="subscribeForm" class="form-row">
+                            <div class="col">
+                                <input type="text" id="emailInput" class="form-control mb-2" placeholder="Email *">
+                            </div>
+                            <div class="col">
+                                <button type="submit" class="btn btn-primary mb-2">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <h4 class="heading-footer-follow-us">Follow Us</h4>
+                        <div class="social-icons">
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+                <hr>
+                <div class="container-fluid left-content">
+                    <div class="row">
+                        <!-- Left side with icon and paragraphs -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <a class="navbar-brand" href="#">
+                                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+                            </a>
+                            <p>THE BOOK BAZAAR draws book lovers of all ages into a community where they can discover great books, engage with booklovers and meet their favourite literary personalities.</p>
+                            <p><i class="fas fa-envelope"></i> estore@thebookbazaar.in</p>
+                            <p><i class="fab fa-whatsapp"></i> +918530206759</p>
+                        </div>
+                        <!-- Right side with "Information" and "Account" sections -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="container">
+                                <div class="row d-flex">
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Information</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">About Us</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Delivery Information</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Privacy Policy</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Terms & Conditions</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Account</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">My Account</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Order History</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Wish List</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Newsletters</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+          </footer>
+          <hr>
+          <div class="copyright text-center bg-white text-dark py-2">
+            <p class="font-rale font-size-14">© 2024 The Book Bazaar Pvt. Ltd. All Rights Reserved.</p>
+          </div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha256-pTxD+DSzIwmwhOqTFN+DB+nHjO4iAsbgfyFq5K5bcE0=" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>

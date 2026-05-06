@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Product Page</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Fontawesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        
+        a {
+            color: black; 
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-container">
+        <div class="header-content">
+            <div class="header-left">
+                <p>WELCOME!</p>
+            </div>
+            <div class="header-right">
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Find a Store</a> 
+                <a href="#"><i class="fas fa-phone-alt"></i> 7788665544</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-styling">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+            </a>
+            
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="fiction.html">Fiction</a>
+                </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="non-fiction.html">Non-Fiction</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="BM.html">Business & Management</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="index.php">New & Noteworthy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php">Summer Reads</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php" style="color: red;">Sale</a>
+              </li>
+            </ul>
+          </div>
+    </nav> 
+    
+    <!-- Main section -->
+    <main id="main-site">
+        <!--first Product page -->
+          
+          <section class="py-3" id="book21Section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <img src="images/hpbook1.webp" alt="book1" class="img-fluid">
+                    </div>
+                    <div class="col-sm-6 py-5">
+                        <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Unfinished</h5>
+                        <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Priyanka Chopra Jonas</small>
+                        
+                        <!-- Product price -->
+                        <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 9 February 2021</p>
+                        <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                            <tr>
+                                <td><strike>RS.800</strike>&nbsp;&nbsp;<span style="font-size: large; font-weight: bold;">Rs.400</span><small style="color: green; font-size: medium; font-weight: bold;">&nbsp;&nbsp;(50% Off)</small></td>
+                            </tr>
+                            <tr>
+                                <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                            </tr>
+                        </table>
+                        <!-- !Product price -->
+            
+                        <div class="col-6">
+                            <!-- Product quantity section -->  
+                            <div class="qty d-flex">
+                                <h6 class="font-baloo">Qty</h6>
+                                <div class="px-2 d-flex font-rale">
+                                    <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                    <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                    <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                                </div>
+                            </div>
+                            <!-- !Product quantity section -->  
+                        </div>
+            
+                        <div class="row pt-4">
+                            <div>
+                                <form action="manage_cart.php" method="POST">
+                                    <!-- Hidden input fields containing book details -->
+                                    <input type="hidden" name="item_name" value="Unfinished">
+                                    <input type="hidden" name="author" value="Priyanka Chopra Jonas">
+                                    <input type="hidden" name="price" value="400">
+                                    <input type="hidden" name="quantity" value="1">
+                                    
+                                    <!-- "Add to Bag" button -->
+                                    <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Add to Bag</button>
+                                </form>
+                            </div>
+                        </div>
+                    
+            
+                        <hr>
+                        <!-- product-details -->
+                            <div id="product-details">
+                                <h5>Product Details</h5>
+                                <table class="product-table">
+                                    <tr>
+                                        <th>Title:</th>
+                                        <td>Unfinished</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Author:</th>
+                                        <td>Priyanka Chopra Jonas</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Publisher:</th>
+                                        <td>Picador</td>
+                                    </tr>
+                                    <tr>
+                                        <th>SKU:</th>
+                                        <td>BK0501377</td>
+                                    </tr>
+                                    <tr>
+                                        <th>EAN:</th>
+                                        <td>9780008507268</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Number Of Pages:</th>
+                                        <td>192</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Language:</th>
+                                        <td>English</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Binding:</th>
+                                        <td>Paperback</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Reading Age:</th>
+                                        <td>18 years and up</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Country Of Origin:</th>
+                                        <td>USA</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Release Date:</th>
+                                        <td>9 February 2021</td>
+                                    </tr>
+                                </table>
+                            </div>
+                         <!-- !product-details -->
+                    </div>
+
+                    <div class="col-12">
+                        <h6 class="font-rubik">Product Description</h6>
+                        <hr>
+                        <p class="font-rale font-size-14">She is the recipient of numerous awards as an actor and producer, with more than sixty Bollywood and Hollywood films to her credit. Most recently, she starred in the Netflix features We Can Be Heroes, directed by Robert Rodriguez, and an adaptation of the Man Booker Prize-winning novel The White Tiger, which she also executive produced. Chopra Jonas starred in and co-produced the Hindi-language The Sky is Pink, which premiered as an official selection at the Toronto International Film Festival in 2019, and is currently developing an untitled buddy comedy with Mindy Kaling and Dan Goor for Universal, which she will co-produce and star in. Priyanka is also in production for the Russo Brothers' Citadel; The Matrix 4; and Where Does My Heart Beat Now with Sony Pictures. Under her production banner Purple Pebble Pictures, Chopra Jonas is partnered with Amazon Studios on a First Look TV deal, where she will develop a slate of global content for the streamer. Purple Pebble Pictures is also partnered with ViacomCBS to create original content focused on diversity and inclusion for its entertainment and youth channels.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!--   !product  -->
+
+    <!--second Product page -->
+    <section class="py-3" id="book22Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/hpbook2.jpg" alt="book2" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Impressions Of Rajasthan</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Carisse Busquet Gerard Busquet</small>
+                    
+                    <!-- Product price -->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 24 October 2003</p>
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td><strike>RS.1000</strike>&nbsp;&nbsp;<span style="font-size: large; font-weight: bold;">Rs.500</span><small style="color: green; font-size: medium; font-weight: bold;">&nbsp;&nbsp;(50% Off)</small></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!-- !Product price -->
+        
+                    <div class="col-6">
+                        <!-- Product quantity section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !Product quantity section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Impressions Of Rajasthan">
+                                <input type="hidden" name="author" value="Carisse Busquet Gerard Busquet">
+                                <input type="hidden" name="price" value="500">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Impressions Of Rajasthan</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Carisse Busquet
+                                        Gerard Busquet</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0496201</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780670099580</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>24 October 2003</td>
+                                </tr>
+                            </table>
+                        </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">Do you ever feel like you're eating the same dishes over and over again, yet feel uninspired or don't have enough time to plan your family's meals? In The Woman's Day Everyday Cookbook, the trusty editors of Woman's Day have done the planning for you. Featuring 365 simple, never-repeating recipes organized by month, the book delivers a huge variety of delicious and healthy dishes for a different meal everyday for a whole year, many prepared in 30 minutes or less.A handy day-to-day meal planner at the beginning of every month takes the work out of organizing your family's meals. The book also spotlights seasonal ingredients for appealing and fuss-free meals, year-round.Each week features a variety of dishes and ingredients so you get the health benefits of eating a varied diet and never get bored with your dinners. Weekly grocery lists make shopping super easy and planned leftover meals get dinner on the table in minutes on busy days. And, by planning your meals, you can stay organized, know exactly what your family is eating and save money too.For decades, the Woman's Day test kitchen has been a trusted source of wholesome, time-saving recipes that appeal to cooks and diners alike. The recipes are easy-to-follow and include cooking time, serving size, nutritional information, handy tips and helpful facts to make cooking easier.So tasty and easy, you'll want to keep using this book year after year!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--third Product page -->
+    <section class="py-3" id="book23Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/hpbook3.avif" alt="book3" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Between Bombay & Mumbai</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">awzan Husain Ashok Hegde</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 01 January 2012</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td><strike>RS.2500</strike>&nbsp;&nbsp;<span style="font-size: large; font-weight: bold;">Rs.1250</span><small style="color: green; font-size: medium; font-weight: bold;">&nbsp;&nbsp;(50% Off)</small></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Between Bombay & Mumbai">
+                                <input type="hidden" name="author" value="awzan Husain Ashok Hegde">
+                                <input type="hidden" name="price" value="1250">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Between Bombay & Mumbai</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Fawzan Husain
+                                        Ashok Hegde
+                                        
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Macmillan</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494939</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>256</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>01 January 2012</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                
+                
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--Fourth Product page -->
+    <section class="py-3" id="book24Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/hpbook4.jpg" alt="book4" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Exotic Indian Interiors</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Tarun Chopra</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 1 January 2006</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td><strike>RS.1250</strike>&nbsp;&nbsp;<span style="font-size: large; font-weight: bold;">Rs.625</span><small style="color: green; font-size: medium; font-weight: bold;">&nbsp;&nbsp;(50% Off)</small></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Exotic Indian Interiors">
+                                <input type="hidden" name="author" value="Tarun Chopra">
+                                <input type="hidden" name="price" value="625">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Exotic Indian Interiors</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Tarun Chopra</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Penguin UK</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494993</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>464</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>1 January 2006</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p>The interiors in India are as exotic and fascinating as the land itself. The geographical diversity of the sub-continent eventually translates into the multiplicity of interiors. Similarity, various degrees of affluence get reflected in the surroundings and in the manner these are built and decorated. The historical evidence of Indian interiors starts within the narratives of the Hindu epics. In physical form, cave dwellings are the earliest example, but the interior space that one can relate to starts appearing from 2nd century B.C. in the form of rock cut cave temples. The great examples of these are Ajanta and Ellora cave temples. Later, the numerous dynasties that ruled India, left their enduring mark by constructing forts for defence and palaces for luxurious living. Towards the end of the colonial rule, a number of ostentatious palaces were added to the Indian landscape, many of them were inspired by European palaces. Today, a number of these palaces have been converted into magnificent hotels.Some forty-five years after independence, the new market based economic reforms woke up Indian economy that was in a state of slumber. The new businesses came, so did the upward mobility of the Indian middle class. The homes were not merely places to seek shelter but started being made over. Being house-proud became the new mantra.This book is a kaleidoscopic journey into the exotic interiors of India reflecting the trends from the grandeur of the Maharajas and interiors of rural India, to the chic contemporary styles influenced from around the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!--Fifth Product page -->
+    <section class="py-3" id="book25Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/hpbook5.webp" alt="book5" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Style Your Perfect Wedding</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">DK</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 29 December 2014</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td><strike>RS.2000</strike>&nbsp;&nbsp;<span style="font-size: large; font-weight: bold;">Rs.1000</span><small style="color: green; font-size: medium; font-weight: bold;">&nbsp;&nbsp;(50% Off)</small></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Style Your Perfect Wedding">
+                                <input type="hidden" name="author" value="DK">
+                                <input type="hidden" name="price" value="1000">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-dark btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Style Your Perfect Wedding</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>DK</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Fourth Estate</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0501281</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780008710637</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>253 pages</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>29 December 2014</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">Want a beautiful wedding that perfectly represents you and your partner? Style Your Perfect Wedding has all the advice you need for the wedding of your dreams. From unique wedding ideas to creative wedding themes, from fun bridal shower ideas to handmade wedding crafts, from a beautiful bouquet to the best dresses for your bridal party, Style Your Perfect Wedding is like having your own private wedding coordinator with you every step of the way to your wedding.
+
+                        Filled with wedding ideas, Style Your Perfect Wedding is easy to browse and reference — tailor your wedding for any season or theme, and create a wedding that's perfect, even for the bride on a budget. It's filled with over 50 charming projects, including: save-the-date cards, centerpieces, linens, ring cushions, and confetti. This book also has fantastic ideas for getting your bridal party involved in designing and planning your wedding.
+                        
+                        This book brings dream weddings within reach, no matter how big or small you want your celebration to be. Want a big, beautiful wedding that your friends and family will talk about for years to come? Want a more intimate wedding, complete with handcrafted details? Style Your Perfect Wedding has everything you could want for a smaller wedding, too. Including notes on wedding customs from around the world, practical advice, and tips and tricks for the bride-to-be, Style Your Perfect Wedding is an indispensable resource for brides.
+                        
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--   !product  -->
+</main>  
+    
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <footer id="footer" class="bg-white text-dark py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-12">
+                        <p class="font-size-14 font-rale text-black-50">Subscribe to our newsletter and stay updated on latest offers, discounts and events near you.</p>
+                        <h4 class="heading-footer">Stay In The Know</h4>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <form id="subscribeForm" class="form-row">
+                            <div class="col">
+                                <input type="text" id="emailInput" class="form-control mb-2" placeholder="Email *">
+                            </div>
+                            <div class="col">
+                                <button type="submit" class="btn btn-primary mb-2">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <h4 class="heading-footer-follow-us">Follow Us</h4>
+                        <div class="social-icons">
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+                <hr>
+                <div class="container-fluid left-content">
+                    <div class="row">
+                        <!-- Left side with icon and paragraphs -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <a class="navbar-brand" href="#">
+                                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+                            </a>
+                            <p>THE BOOK BAZAAR draws book lovers of all ages into a community where they can discover great books, engage with booklovers and meet their favourite literary personalities.</p>
+                            <p><i class="fas fa-envelope"></i> estore@thebookbazaar.in</p>
+                            <p><i class="fab fa-whatsapp"></i> +918530206759</p>
+                        </div>
+                        <!-- Right side with "Information" and "Account" sections -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="container">
+                                <div class="row d-flex">
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Information</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">About Us</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Delivery Information</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Privacy Policy</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Terms & Conditions</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Account</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">My Account</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Order History</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Wish List</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Newsletters</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+          </footer>
+          <hr>
+          <div class="copyright text-center bg-white text-dark py-2">
+            <p class="font-rale font-size-14">© 2024 The Book Bazaar Pvt. Ltd. All Rights Reserved.</p>
+          </div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha256-pTxD+DSzIwmwhOqTFN+DB+nHjO4iAsbgfyFq5K5bcE0=" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>

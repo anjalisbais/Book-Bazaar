@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Product Page</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Fontawesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        
+        a {
+            color: black; 
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-container">
+        <div class="header-content">
+            <div class="header-left">
+                <p>WELCOME!</p>
+            </div>
+            <div class="header-right">
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Find a Store</a> 
+                <a href="#"><i class="fas fa-phone-alt"></i> 7788665544</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-styling">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+            </a>
+            </div>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="fiction.html">Fiction</a>
+                </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="non-fiction.html">Non-Fiction</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="BM.html">Business & Management</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="index.php">New & Noteworthy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php">Summer Reads</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php" style="color: red;">Sale</a>
+              </li>
+            </ul>
+          </div>
+    </nav> 
+    
+    <!-- Main section -->
+    <main id="main-site">
+        <!--first Product page -->
+          
+          <section class="py-3" id="book6Section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <img src="images/srbook1.webp" alt="book1" class="img-fluid">
+                    </div>
+                    <div class="col-sm-6 py-5">
+                        <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Beach Rivals</h5>
+                        <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Georgie Tilney</small>
+                        
+                        <!---product price-->
+                        <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 20 July 2023</p>   
+                        <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                            <tr>
+                                <td>Rs.499</td>
+                            </tr>
+                            <tr>
+                                <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                            </tr>
+                        </table>
+                        <!---!product price-->
+            
+                        <div class="col-6">
+                            <!-- product qty section -->  
+                            <div class="qty d-flex">
+                                <h6 class="font-baloo">Qty</h6>
+                                <div class="px-2 d-flex font-rale">
+                                    <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                    <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                    <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                                </div>
+                            </div>
+                            <!-- !product qty section -->  
+                        </div>
+            
+                        <div class="row pt-4">
+                            <div class="pb-3">
+                                <button type="submit" class="btn btn-dark btn-block">Proceed to Buy</button>
+                            </div>
+                            <div>
+                                <form action="manage_cart.php" method="POST">
+                                    <!-- Hidden input fields containing book details -->
+                                    <input type="hidden" name="item_name" value="Beach Rivals">
+                                    <input type="hidden" name="author" value="Georgie Tilney">
+                                    <input type="hidden" name="price" value="499">
+                                    <input type="hidden" name="quantity" value="1">
+                                    
+                                    <!-- "Add to Bag" button -->
+                                    <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                                </form>
+                            </div>
+                        </div>
+                    
+            
+                        </div>
+                        
+                        <hr>
+                        <!-- product-details -->
+                            <div id="product-details">
+                                <h5>Product Details</h5>
+                                <table class="product-table">
+                                    <tr>
+                                        <th>Title:</th>
+                                        <td>Beach Rivals</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Author:</th>
+                                        <td>Georgie Tilney</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Publisher:</th>
+                                        <td>Penguin</td>
+                                    </tr>
+                                    <tr>
+                                        <th>SKU:</th>
+                                        <td>BK0501377</td>
+                                    </tr>
+                                    <tr>
+                                        <th>EAN:</th>
+                                        <td>9780008507268</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Number Of Pages:</th>
+                                        <td>448</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Language:</th>
+                                        <td>English</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Binding:</th>
+                                        <td>Paperback</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Reading Age:</th>
+                                        <td>14 years and up</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Country Of Origin:</th>
+                                        <td>India</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Release Date:</th>
+                                        <td>20 July 2023</td>
+                                    </tr>
+                                </table>
+                            </div>
+                         <!-- !product-details -->
+                    </div>
+
+                    <div class="col-12">
+                        <h6 class="font-rubik">Product Description</h6>
+                        <hr>
+                        <p class="font-rale font-size-14">Complete sunshine in book form... a delicious slow burn love story' Cressida McLaughlin, author of The Staycation
+
+                            'The perfect slice of summer escapism... I read it in one sitting!' Catherine Walsh, author of Holiday Romance
+                            
+                            THE PERFECT READ FOR YOUR NEXT SHORT HAUL FLIGHT!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!--   !product  -->
+
+    <!--second Product page -->
+    <section class="py-3" id="book7Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/srbook3.webp" alt="book1" class="img-fluid">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Do Over</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Lynn Painter</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 20 July 2023</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs.499</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <button type="submit" class="btn btn-dark btn-block">Proceed to Buy</button>
+                        </div>
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Beach Rivals">
+                                <input type="hidden" name="author" value="Georgie Tilney">
+                                <input type="hidden" name="price" value="499">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Do-Over</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Lynn Painter</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Simon & Schuster</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0496201</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780670099580</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>320</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                <tr>
+                                    <th>Reading Age:</th>
+                                    <td>14 years and up</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>6 December 2022</td>
+                                </tr>
+                            </table>
+                        </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">In this riotous young adult romp for fans of Recommended for You and A Cuban Girl’s Guide to Tea and Tomorrow, a teen girl has the worst Valentine’s Day ever—only to relive it over and over again.
+
+                        After living through a dumpster fire of a Valentine’s Day, Emilie Hornby escapes to her grandmother’s house for some comfort and a consolation pint of Ben & Jerry’s. She passes out on the couch, but when she wakes up, she’s back home in her own bed—and it’s Valentine’s Day all over again. And the next day? Another nightmare V-Day.
+                        
+                        Emilie is stuck in some sort of time loop nightmare that she can’t wake up from as she re-watches her boyfriend, Josh, cheat on her day after day. In addition to Josh’s recurring infidelity, Emilie can’t get away from the enigmatic Nick, who she keeps running into—sometimes literally—in unfortunate ways.
+                        
+                        How many days can one girl passively watch her life go up in flames? And when something good starts to come out of these terrible days, what happens when the universe stops doling out do-overs?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--third Product page -->
+    <section class="py-3" id="book8Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/srbook4.webp" alt="book3" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">An Improbable Season</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Rosalyn Eves</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date:12 October 2023</p>   
+                    <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>RS.550 </td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="An Improbable Season">
+                                <input type="hidden" name="author" value="Rosalyn Eves">
+                                <input type="hidden" name="price" value="550">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+    
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>An Improbable Season</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Rosalyn Eves</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Macmillan</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494939</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>256</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>United Kingdom</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>12 October 2023</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">For fans of Bridgerton, An Improbable Season is a swoony Regency romance by Rosalyn Eves about three young women, their big dreams, and a London Season gone awry.
+
+                        When Thalia, Kalliope, and Charis set off to Regency London for their first Season, they each have clear goals ― few of which include matrimony. Thalia means to make her mark among the intelligentsia and publish her poetry, Charis hopes to earn her place among the scientific elite, and Kalliope aims to take the fashionable ton by storm. But this Season, it doesn't take long for things to fall apart. . .
+                        
+                        Kalli finds herself embroiled in scandal and reliant upon an arranged marriage to redeem her reputation, Thalia's dreams of publication are threatened by her attraction to a charming rake, and Charis finds herself an unexpected social hit – and the source of a family scandal that her heart might not survive. Can this roller-coaster Season find its happily ever after?
+                        
+                        'If you’re looking for your next Bridgerton-esque fix, it’s all too probable you’ll find An Improbable Season as utterly charming as I did.' – Jennieke Cohen, author of My Fine Fellow</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--Fourth Product page -->
+    <section class="py-3" id="book9Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/srbook5.webp" alt="book4" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Happy Place</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Emily Henry</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date:25 May 2023</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs.699</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Happy Place">
+                                <input type="hidden" name="author" value="Emily Henry">
+                                <input type="hidden" name="price" value="699">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Happy Place</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Emily Henry</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Viking</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494993</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>256</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>25 May 2023</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">Two exes. One pact.
+                        Could this holiday change everything?
+                        
+                        'One of my favourite authors' Colleen Hoover, It Ends With Us
+                        'The master of witty repartee' Daily Mail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!--Fifth Product page -->
+      <section class="py-3" id="book10Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/srbook6.webp" alt="book5" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Things I Wanted To Say</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Monica Murphy</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date:9 March 2023</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs.599</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Things I Wanted To Say">
+                                <input type="hidden" name="author" value="Monica Murphy">
+                                <input type="hidden" name="price" value="599">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+    
+        <hr>
+    
+        <!-- product-details -->
+        <div id="product-details" class="col-12">
+            <h5>Product Details</h5>
+            <table class="product-table">
+                <tr>
+                    <th>Title:</th>
+                    <td>Things I wanted To Say</td>
+                </tr>
+                <tr>
+                    <th>Author:</th>
+                    <td>Monica Murphy</td>
+                </tr>
+                <tr>
+                    <th>Publisher:</th>
+                    <td>Fourth Estate</td>
+                </tr>
+                <tr>
+                    <th>SKU:</th>
+                    <td>BK0501281</td>
+                </tr>
+                <tr>
+                    <th>EAN:</th>
+                    <td>9780008710637</td>
+                </tr>
+                <tr>
+                    <th>Number Of Pages:</th>
+                    <td>464 pages</td>
+                </tr>
+                <tr>
+                    <th>Language:</th>
+                    <td>English</td>
+                </tr>
+                <tr>
+                    <th>Binding:</th>
+                    <td>Paperback</td>
+                </tr>
+                <tr>
+                    <th>Country Of Origin:</th>
+                    <td>India</td>
+                </tr>
+                <tr>
+                    <th>Release Date:</th>
+                    <td>9 March 2023</td>
+                </tr>
+            </table>
+        </div>
+        <!-- !product-details -->
+        </div>
+    
+        <div class="col-12">
+            <h6 class="font-rubik">Product Description</h6>
+            <hr>
+            <p class="font-rale font-size-14">
+                From the bestselling author of A Million Kisses In Your Lifetime, this is the deliciously dark Lancaster Prep novel that will have you hanging onto every word . . . 'Whit and Summer's chemistry is absolute fire from the beginning. I'm literally STILL thinking about it after reading it TWICE!!' 5***** Reader Review 'Dark, twisty, and utterly enthralling. A page turning blend of combustible chemistry, a strong sassy heroine, dark desires and red-hot steam' 5***** Reader Review
+            </p>
+        </div>
+    </section>
+
+
+
+        
+
+         <!-- Half Priced Books -->
+<section id="halfpricedbooks">
+    <div class="container py-5">
+        <h1 class="newnoteworthy-heading">Half Priced Books</h1>
+        <hr>
+        <!-- Outer Owl Carousel -->
+        <div class="owl-carousel owl-theme">
+            <!-- First Carousel Item -->
+            <div class="item py-2">
+            <form action="manage_cart.php" method="POST">
+                <div class="book">
+                    <a href="saleproductpage.html?book=book21"><img src="images/hpbook1.webp" alt="book1" class="img-fluid">
+                        <div class="newnoteworthy-content-text">
+                            <h2 class="book-title">Unfinished</h2>
+                            <h3 class="book-author">Priyanka Chopra</h3>
+                        </div>
+                    </a>
+                    <div class="price py-2">
+                        <span id="originalPrice" class="original-price">Rs.800<br></span>
+                        <span id="discount" class="discount-tag">(50% off)</span>
+                    </div>
+                    <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                    
+                </div>
+            
+        </div>
+
+        <!-- Second Carousel Item -->
+        <div class="item py-2">
+        
+            <div class="book">
+                <a href="saleproductpage.html?book=book22"><img src="images/hpbook2.jpg" alt="book2" class="img-fluid">
+                    <div class="newnoteworthy-content-text">
+                        <h2 class="book-title">Impressions Of Rajasthan</h2>
+                        <h3 class="book-author">Carisse Busquet<br>Gerard Busquet</h3>
+                    </div>
+                </a>
+                <div class="price py-2">
+                    <span id="originalPrice" class="original-price">Rs.1000<br></span>
+                    <span id="discount" class="discount-tag">(50% off)</span>
+                </div>
+                <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+                
+            </div>
+        
+    </div>
+
+    <!-- Third Carousel Item -->
+    <div class="item py-2">
+    
+        <div class="book">
+            <a href="saleproductpage.html?book=book23"><img src="images/hpbook3.avif" alt="book3" class="img-fluid">
+                <div class="newnoteworthy-content-text">
+                    <h2 class="book-title">Between Bombay & Mumbai</h2>
+                    <h3 class="book-author">Fawzan Husain<br>Ashok Hegde</h3>
+                </div>
+            </a>
+            <div class="price py-2">
+                <span id="originalPrice" class="original-price">Rs.2500<br></span>
+                <span id="discount" class="discount-tag">(50% off)</span>
+            </div>
+            <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+        </div>
+    
+</div>
+
+<div class="item py-2">
+
+    <div class="book">
+        <a href="saleproductpage.html?book=book24"><img src="images/hpbook4.jpg" alt="book4" class="img-fluid">
+            <div class="newnoteworthy-content-text">
+                <h2 class="book-title">Exotic Indian Interiors</h2>
+                <h3 class="book-author">Tarun Chopra</h3>
+            </div>
+        </a>
+        <div class="price py-2">
+            <span id="originalPrice" class="original-price">Rs.1250<br></span>
+            <span id="discount" class="discount-tag">(50% off)</span>
+        </div>
+        <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Book</button>
+        
+    </div>
+
+</div>
+
+<div class="item py-2">
+
+<div class="book">
+    <a href="saleproductpage.html?book=book25"><img src="images/hpbook5.webp" alt="book5" class="img-fluid">
+        <div class="newnoteworthy-content-text">
+            <h2 class="book-title">Style Your Perfect Wedding</h2>
+            <h3 class="book-author">DK</h3>
+        </div>
+    </a>
+    <div class="price py-2">
+        <span id="originalPrice" class="original-price">Rs.2000<br></span>
+        <span id="discount" class="discount-tag">(50% off)</span>
+    </div>
+    <button type="submit" name="add_to_bag" class="btn btn-warning font-size-12">View Boook</button>
+    
+</div>
+
+</div>
+</div>
+</div>
+<!-- End Outer Owl Carousel -->
+</div>
+</section>
+
+
+
+
+    </main>  
+    
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <footer id="footer" class="bg-white text-dark py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-12">
+                        <p class="font-size-14 font-rale text-black-50">Subscribe to our newsletter and stay updated on latest offers, discounts and events near you.</p>
+                        <h4 class="heading-footer">Stay In The Know</h4>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <form id="subscribeForm" class="form-row">
+                            <div class="col">
+                                <input type="text" id="emailInput" class="form-control mb-2" placeholder="Email *">
+                            </div>
+                            <div class="col">
+                                <button type="submit" class="btn btn-primary mb-2">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <h4 class="heading-footer-follow-us">Follow Us</h4>
+                        <div class="social-icons">
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+                <hr>
+                <div class="container-fluid left-content">
+                    <div class="row">
+                        <!-- Left side with icon and paragraphs -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <a class="navbar-brand" href="#">
+                                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+                            </a>
+                            <p>THE BOOK BAZAAR draws book lovers of all ages into a community where they can discover great books, engage with booklovers and meet their favourite literary personalities.</p>
+                            <p><i class="fas fa-envelope"></i> estore@thebookbazaar.in</p>
+                            <p><i class="fab fa-whatsapp"></i> +918530206759</p>
+                        </div>
+                        <!-- Right side with "Information" and "Account" sections -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="container">
+                                <div class="row d-flex">
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Information</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">About Us</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Delivery Information</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Privacy Policy</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Terms & Conditions</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Account</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">My Account</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Order History</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Wish List</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Newsletters</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+          </footer>
+          <hr>
+          <div class="copyright text-center bg-white text-dark py-2">
+            <p class="font-rale font-size-14">© 2024 The Book Bazaar Pvt. Ltd. All Rights Reserved.</p>
+          </div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha256-pTxD+DSzIwmwhOqTFN+DB+nHjO4iAsbgfyFq5K5bcE0=" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Product Page</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Fontawesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        
+        a {
+            color: black; 
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-container">
+        <div class="header-content">
+            <div class="header-left">
+                <p>WELCOME!</p>
+            </div>
+            <div class="header-right">
+                
+                <a href="#"><i class="fas fa-phone-alt"></i> 7788665544</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-styling">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+            </a>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="fiction.html">Fiction</a>
+                </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="non-fiction.html">Non-Fiction</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="BM.html">Business & Management</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="index.php">New & Noteworthy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php">Summer Reads</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active"  href="index.php" style="color: red;">Sale</a>
+              </li>
+            </ul>
+          </div>
+    </nav> 
+    
+    <!-- Main section -->
+    <main id="main-site">
+        <!--first Product page -->
+          
+          <section class="py-3" id="book11Section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <img src="images/BM4.webp" alt="book1" class="img-fluid">
+                    </div>
+                    <div class="col-sm-6 py-5">
+                        <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Rich Dad Poor Dad</h5>
+                        <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Robert T. Kiyosaki</small>
+                        
+                        <!---product price-->
+                        <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 1 January 2022</p>   
+                        <table class="my-3" style="font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                            <tr>
+                                <td>Rs.599</td>
+                            </tr>
+                            <tr>
+                                <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                            </tr>
+                        </table>
+                        <!---!product price-->
+            
+                        <div class="col-6">
+                            <!-- product qty section -->  
+                            <div class="qty d-flex">
+                                <h6 class="font-baloo">Qty</h6>
+                                <div class="px-2 d-flex font-rale">
+                                    <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                    <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                    <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                                </div>
+                            </div>
+                            <!-- !product qty section -->  
+                        </div>
+            
+                        <div class="row pt-4">
+                            <div>
+                                <!-- Add to Bag form -->
+                                <form action="manage_cart.php" method="POST">
+                                    <!-- Hidden input fields containing book details -->
+                                    <input type="hidden" name="item_name" value="Rich Dad Poor Dad">
+                                    <input type="hidden" name="author" value="Robert T. Kiyosaki">
+                                    <input type="hidden" name="price" value="599">
+                                    <input type="hidden" name="quantity" value="1">
+                                    
+                                    <!-- "Add to Bag" button -->
+                                    <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                                </form>
+                            </div>
+                        </div>
+                    
+            
+                        <hr>
+                        <!-- product-details -->
+                            <div id="product-details">
+                                <h5>Product Details</h5>
+                                <table class="product-table">
+                                    <tr>
+                                        <th>Title:</th>
+                                        <td>Rich Dad Poor Dad</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Author:</th>
+                                        <td>Robert T. Kiyosaki</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Publisher:</th>
+                                        <td>PLATA PUBLISHING</td>
+                                    </tr>
+                                    <tr>
+                                        <th>SKU:</th>
+                                        <td>BK0501377</td>
+                                    </tr>
+                                    <tr>
+                                        <th>EAN:</th>
+                                        <td>9780008507268</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Number Of Pages:</th>
+                                        <td>448</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Language:</th>
+                                        <td>English</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Binding:</th>
+                                        <td>Paperback</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Reading Age:</th>
+                                        <td>10 years and up</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Country Of Origin:</th>
+                                        <td>USA</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Release Date:</th>
+                                        <td>1 January 2022</td>
+                                    </tr>
+                                </table>
+                            </div>
+                         <!-- !product-details -->
+                    </div>
+
+                    <div class="col-12">
+                        <h6 class="font-rubik">Product Description</h6>
+                        <hr>
+                        <p class="font-rale font-size-14">April of 2022 marks a 25-year milestone for the personal finance classic Rich Dad Poor Dad that still ranks as the #1 Personal Finance book of all time. And although 25 years have passed since Rich Dad Poor Dad was first published,readers will find that very little in the book itself has changed ― and for good reason. While so much in our world is changing a high speed, the lessons about money and the principles of Rich Dad Poor Dad haven’t changed. Today, as money continues to play a key role in our daily lives, the messages in Robert Kiyosaki’s international bestseller are more timely and more important than ever.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!--   !product  -->
+
+    <!--second Product page -->
+    <section class="py-3" id="book12Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/BM3.webp" alt="book2" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Psychology Of Money</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Lynn Painter</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: 15 July 2021</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>RS.399</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <!-- Add to Bag form -->
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Psychology Of Money">
+                                <input type="hidden" name="author" value="Lynn Painter">
+                                <input type="hidden" name="price" value="399">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Psychology Of Money</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Lynn Painter</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0496201</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780670099580</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>Release date: 15 July 2021</td>
+                                </tr>
+                            </table>
+                        </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">Timeless lessons on wealth, greed, and happiness doing well with money isn?t necessarily about what you know. It?s about how you behave. And behavior is hard to teach, even to really smart people. How to manage money, invest it, and make business decisions are typically considered to involve a lot of mathematical calculations, where data and formulae tell us exactly what to do. But in the real world, people don?t make financial decisions on a spreadsheet. They make them at the dinner table, or in a meeting room, where personal history, your unique view of the world, ego, pride, marketing, and odd incentives are scrambled together. In the psychology of money, the author shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life?s most important matters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--third Product page -->
+    <section class="py-3" id="book13Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/book7.webp" alt="book3" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Mother I Never Knew</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Sudha Murty</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date: Year 2020</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>RS.299</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div>
+                            <!-- Add to Bag form -->
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Mother I Never Knew">
+                                <input type="hidden" name="author" value="Sudha Murty">
+                                <input type="hidden" name="price" value="299">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+            
+        
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>TheMother I Never Knew</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Sudha Murty</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Macmillan</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494939</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>256</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>Year 2020</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">Sudha Murty was born in 1950 in Shiggaon, north Karnataka. A prolific writer in English and Kannada, she has written novels, technical books, travelogues, collections of short stories and non-fiction pieces, and bestselling books for children. Her books have been translated into all major Indian languages. She weaves magical tales and especially enjoys writing for young readers. A generation of children has grown up reading her books and her stories are available in textbooks across schools in India.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--   !product  -->
+
+    <!--Fourth Product page -->
+    <section class="py-3" id="book14Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/BM2.webp" alt="book4" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">The Personal MBA: A World- Class Business Education In A Single Volume</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Seth Godin</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date:30 December 2019</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs.699</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <!-- Add to Bag form -->
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="The Personal MBA: A World- Class Business Education In A Single Volume">
+                                <input type="hidden" name="author" value="Seth Godin">
+                                <input type="hidden" name="price" value="699">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>The Personal MBA: A World- Class Business Education In A Single Volume</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Seth Godin</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Penguin UK</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0494993</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780143467588</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>464</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Hardcover</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>30 December 2019</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">The Personal MBA: A World-Class Business Education in a Single Volume is a business book written by Josh Kaufman.
+
+                        This is a book that has thousands of people about every single aspect of business there is. It presents to readers a broad spectrum of knowledge. This will help them transform their business, career, or even their working life forever. The author tells the readers that studying an MBA at either a top school or even a normal school involves a huge investment of time, exertion and cold hard money depends on their life goals. If the reader does not want to work in an investment bank, or a consulting firm, then it probably will not be worth it.
+                        
+                        This book gives readers the hard truth about what they need to know. This book allows readers to learn for themselves what they need to know. It provides them with tools without having to attend university. It gives readers the mental models in every subject that they will find necessary for commercial success. It teaches readers about different topics such as products, marketing, sales and finances. It also teaches readers about human psychology, creating systems and teamwork. This book gives readers the confidence to beat the average MBA graduate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!--Fifth Product page -->
+    <section class="py-3" id="book15Section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <img src="images/BM1.webp" alt="book5" class="img-fluid" style="max-height: 700px;">
+                </div>
+                <div class="col-sm-6 py-5">
+                    <h5 class="product-page-heading" style="font-size: 35px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; color: black;">Zero To One</h5>
+                    <small class="product-page-subcontent" style="font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(53, 35, 35);">Blake Master</small>
+                    
+                    <!---product price-->
+                    <p class="product-page-subcontent" style="font-size: 15px; font-family: 'Arial, Helvetica, sans-serif', sans-serif; color: rgb(45, 45, 45);">Release date:6 September 2014</p>   
+                    <table class="my-3" style="font-size: 15px; font-family:Arial, Helvetica, sans-serif; color: rgb(45, 45, 45);">
+                        <tr>
+                            <td>Rs.599</td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-size-16 text-danger"></span>(Inclusive of all taxes)</td>
+                        </tr>
+                    </table>
+                    <!---!product price-->
+        
+                    <div class="col-6">
+                        <!-- product qty section -->  
+                        <div class="qty d-flex">
+                            <h6 class="font-baloo">Qty</h6>
+                            <div class="px-2 d-flex font-rale">
+                                <button class="qty-down border bg-light" data-id="pro1"><i class="fas fa-angle-down"></i></button>
+                                <input type="number" data-id="pro1" class="qty_input border px-2 bg-light" disabled value="1" placeholder="1">
+                                <button class="qty-up border bg-light" data-id="pro1"><i class="fas fa-angle-up"></i></button>
+                            </div>
+                        </div>
+                        <!-- !product qty section -->  
+                    </div>
+        
+                    <div class="row pt-4">
+                        <div class="pb-3">
+                            <!-- Add to Bag form -->
+                            <form action="manage_cart.php" method="POST">
+                                <!-- Hidden input fields containing book details -->
+                                <input type="hidden" name="item_name" value="Zero To One">
+                                <input type="hidden" name="author" value="Blake Master">
+                                <input type="hidden" name="price" value="599">
+                                <input type="hidden" name="quantity" value="1">
+                                
+                                <!-- "Add to Bag" button -->
+                                <button type="submit" name="add_to_cart" class="btn btn-white btn-block">Add to Bag</button>
+                            </form>
+                        </div>
+                    </div>
+                
+        
+        
+                    <hr>
+                    <!-- product-details -->
+                        <div id="product-details">
+                            <h5>Product Details</h5>
+                            <table class="product-table">
+                                <tr>
+                                    <th>Title:</th>
+                                    <td>Zero To One</td>
+                                </tr>
+                                <tr>
+                                    <th>Author:</th>
+                                    <td>Blake Master</td>
+                                </tr>
+                                <tr>
+                                    <th>Publisher:</th>
+                                    <td>Fourth Estate</td>
+                                </tr>
+                                <tr>
+                                    <th>SKU:</th>
+                                    <td>BK0501281</td>
+                                </tr>
+                                <tr>
+                                    <th>EAN:</th>
+                                    <td>9780008710637</td>
+                                </tr>
+                                <tr>
+                                    <th>Number Of Pages:</th>
+                                    <td>253 pages</td>
+                                </tr>
+                                <tr>
+                                    <th>Language:</th>
+                                    <td>English</td>
+                                </tr>
+                                <tr>
+                                    <th>Binding:</th>
+                                    <td>Paperback</td>
+                                </tr>
+                                <tr>
+                                    <th>Country Of Origin:</th>
+                                    <td>India</td>
+                                </tr>
+                                <tr>
+                                    <th>Release Date:</th>
+                                    <td>9 March 2023</td>
+                                </tr>
+                            </table>
+                            </div>
+                     <!-- !product-details -->
+                </div>
+
+                <div class="col-12">
+                    <h6 class="font-rubik">Product Description</h6>
+                    <hr>
+                    <p class="font-rale font-size-14">What Valuable Company is Nobody Building?
+
+                        The next Bill Gates will not build an operating system. The next Larry Page or Sergey Brin won’t make a search engine. If you are copying these guys, you aren’t learning from them. It’s easier to copy a model than to make something new: doing what we already know how to do takes the world from 1 to n, adding more of something familiar. Every new creation goes from 0 to 1. This book is about how to get there.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--   !product  -->
+
+
+
+
+        
+
+        <!-- Half Priced Books -->
+        <section id="halfpricedbooksProductpage">
+            <div class="container py-5">
+                <div class="col-lg-3">
+                    <h1 class="newnoteworthy-heading">You may also like</h1>
+                </div>
+                <hr>
+                <div class="col-lg-9">
+                <!-- Outer Owl Carousel -->
+                <div class="owl-carousel owl-theme">
+                    <!-- First Carousel Item -->
+                    <div class="item py-2">
+                        <div class="book">
+                            <a href="#"><img src="images/hpbook1.webp" alt="book1" class="img-fluid"></a>
+                            <div class="newnoteworthy-content-text">
+                                <h2>Unfinished</h2>
+                                <h3>Priyanka Chopra</h3>
+                                <div class="price py-2">
+                                    <span id="originalPrice" class="original-price">Rs.800<br></span>
+                                    <span id="discount" class="discount-tag">(50% off)</span>
+                                </div>
+                                <button type="submit" class="btn btn-warning font-size-12">Add to Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Second Carousel Item -->
+                    <div class="item py-2">
+                        <div class="book">
+                            <a href="#"><img src="images/hpbook2.jpg" alt="book2" class="img-fluid"></a>
+                            <div class="newnoteworthy-content-text">
+                                <h2>Impressions Of Rajasthan</h2>
+                                <h3>Carisse Busquet
+                                    Gerard Busquet</h3>
+                                    <div class="price py-2">
+                                        <span id="originalPrice" class="original-price">Rs.1000<br></span>
+                                        <span id="discount" class="discount-tag">(50% off)</span>
+                                    </div>
+                                <button type="submit" class="btn btn-warning font-size-12">Add to Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Third Carousel Item -->
+                    <div class="item py-2">
+                        <div class="book">
+                            <a href="#"><img src="images/hpbook3.avif" alt="book3" class="img-fluid"></a>
+                            <div class="newnoteworthy-content-text">
+                                <h2>Between Bombay & Mumbai</h2>
+                                <h3>Fawzan Husain
+                                    Ashok Hegde</h3>
+                                    <div class="price py-2">
+                                        <span id="originalPrice" class="original-price">Rs.2500<br></span>
+                                        <span id="discount" class="discount-tag">(50% off)</span>
+                                    </div>
+                                <button type="submit" class="btn btn-warning font-size-12">Add to Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item py-2">
+                        <div class="book">
+                            <a href="#"><img src="images/hpbook4.jpg" alt="book4" class="img-fluid"></a>
+                            <div class="newnoteworthy-content-text">
+                                <h2>Exotic Indian Interiors</h2>
+                                <h3>Tarun Chopra</h3>
+                                <div class="price py-2">
+                                    <span id="originalPrice" class="original-price">Rs.1250<br></span>
+                                    <span id="discount" class="discount-tag">(50% off)</span>
+                                </div>
+                                <button type="submit" class="btn btn-warning font-size-12">Add to Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item py-2">
+                        <div class="book">
+                            <a href="#"><img src="images/hpbook5.webp" alt="book5" class="img-fluid"></a>
+                            <div class="newnoteworthy-content-text">
+                                <h2>Style Your Perfect Wedding</h2>
+                                <h3>DK</h3>
+                                <div class="price py-2">
+                                    <span id="originalPrice" class="original-price">Rs.2000<br></span>
+                                    <span id="discount" class="discount-tag">(50% off)</span>
+                                </div>
+                                <button type="submit" class="btn btn-warning font-size-12">Add to Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Outer Owl Carousel -->
+            </div>
+            </div>
+        </section>
+
+
+    </main>  
+    
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <footer id="footer" class="bg-white text-dark py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-12">
+                        <p class="font-size-14 font-rale text-black-50">Subscribe to our newsletter and stay updated on latest offers, discounts and events near you.</p>
+                        <h4 class="heading-footer">Stay In The Know</h4>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <form id="subscribeForm" class="form-row">
+                            <div class="col">
+                                <input type="text" id="emailInput" class="form-control mb-2" placeholder="Email *">
+                            </div>
+                            <div class="col">
+                                <button type="submit" class="btn btn-primary mb-2">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <h4 class="heading-footer-follow-us">Follow Us</h4>
+                        <div class="social-icons">
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+                <hr>
+                <div class="container-fluid left-content">
+                    <div class="row">
+                        <!-- Left side with icon and paragraphs -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <a class="navbar-brand" href="#">
+                                <i class="fa-solid fa-book-bookmark"></i> <span class="icon-text">THE BOOK BAZAAR</span>
+                            </a>
+                            <p>THE BOOK BAZAAR draws book lovers of all ages into a community where they can discover great books, engage with booklovers and meet their favourite literary personalities.</p>
+                            <p><i class="fas fa-envelope"></i> estore@thebookbazaar.in</p>
+                            <p><i class="fab fa-whatsapp"></i> +918530206759</p>
+                        </div>
+                        <!-- Right side with "Information" and "Account" sections -->
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="container">
+                                <div class="row d-flex">
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Information</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">About Us</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Delivery Information</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Privacy Policy</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Terms & Conditions</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                        <h4 class="font-rubik font-size-20">Account</h4>
+                                        <div class="d-flex flex-column">
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">My Account</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Order History</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Wish List</a>
+                                            <a href="#" class="font-rale font-size-14 text-dark-50 pb-1">Newsletters</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+          </footer>
+          <hr>
+          <div class="copyright text-center bg-white text-dark py-2">
+            <p class="font-rale font-size-14">© 2024 The Book Bazaar Pvt. Ltd. All Rights Reserved.</p>
+          </div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha256-pTxD+DSzIwmwhOqTFN+DB+nHjO4iAsbgfyFq5K5bcE0=" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>
